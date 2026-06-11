@@ -1,0 +1,22 @@
+{
+  "name": "scheduling-jobs-nodejs",
+  "version": "1.0.0",
+  "description": "A Node.js scheduling jobs project that demonstrates how to execute tasks at specific dates and times, create recurring jobs using cron schedules, and automate background processes. Built for learning job scheduling, task automation, and server-side cron operations in Node.js.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "https://www.linkedin.com/in/rahul-rajeevan/",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-schedule": "^2.1.1"
+  }
+}
